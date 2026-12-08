@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aitfadillatifa.github.io/multiple-accounts-dual-spaces/sitemap.xml
+Sitemap: https://aitfadillatifa.github.io/multiple-accounts-clone-apps/sitemap.xml
